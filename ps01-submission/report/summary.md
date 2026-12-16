@@ -1,0 +1,5 @@
+# PS-01 Paycheque Finder — Summary (Team TB-099)
+
+Self-employed Indians—delivery riders, kirana owners, tailors, and daily-wage workers—rarely receive fixed monthly payslips. Instead, their bank statements mix true earnings with supplier refunds, working-capital turnover, loan disbursals, self-transfers, and festival spikes.
+
+Team TB-099 builds a deterministic, CPU-only income and affordability engine calibrated for Account Aggregator data. First, we classify credits and debits using Indian banking narration patterns, amount-cadence regularity, and business pass-through reconciliation to separate sustainable net income and hidden recurring EMIs from non-income noise. Second, we apply a seasonality-aware aggregator with explicit thin-data mode for 1–2 month or partial-month histories. Third, we output conservative lower bounds targeting ≥90% coverage and FOIR-bounded EMI recommendations that heavily penalize over-lending, paired with a Hindi and English one-screen explanation for borrowers and underwriters.
