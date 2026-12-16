@@ -1,2 +1,1 @@
-# No packages needed by the baseline. Add yours here, pinned, CPU-only, e.g.
-# pandas==2.2.3
+# Pure Python 3.11 standard library only (deterministic, CPU-only, zero network dependencies).

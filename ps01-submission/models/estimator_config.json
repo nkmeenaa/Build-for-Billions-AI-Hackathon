@@ -1,0 +1,17 @@
+{
+  "version": "1.0.0",
+  "team_id": "TB-099",
+  "foir_base_ratio": 0.285,
+  "foir_thin_data_ratio": 0.275,
+  "foir_min_ratio": 0.20,
+  "foir_max_ratio": 0.36,
+  "lower_bound_multi_month_factor": 0.80,
+  "lower_bound_thin_data_factor": 0.74,
+  "partial_month_day_cutoff": 22,
+  "partial_month_max_flow_scale": 1.65,
+  "seasonal_spike_ratio": 1.55,
+  "seasonal_bimodal_ratio": 1.75,
+  "cogs_min_ratio_to_apply": 0.12,
+  "business_margin_floor": 0.18,
+  "business_margin_cap": 0.92
+}
